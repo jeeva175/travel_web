@@ -1,0 +1,105 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Dynamic Color Palette - Premium Light Theme */
+  --primary-hue: 250;
+  --secondary-hue: 320;
+
+  /* Vibrant Accents */
+  --color-primary: hsl(var(--primary-hue), 85%, 60%);
+  --color-primary-dark: hsl(var(--primary-hue), 85%, 50%);
+  --color-secondary: hsl(var(--secondary-hue), 85%, 60%);
+  --color-accent: hsl(190, 90%, 60%);
+
+  /* Light High-Key Backgrounds */
+  --color-bg-mesh-1: hsla(260, 100%, 85%, 0.4);
+  --color-bg-mesh-2: hsla(320, 100%, 85%, 0.4);
+  --color-bg-dark: #f8fafc;
+  /* actually light now */
+
+  /* Text Colors */
+  --color-text-main: #1a1b26;
+  --color-text-muted: #64748b;
+  --color-text-light: #f8fafc;
+
+  /* Light Glass Surfaces */
+  --color-surface-white: rgba(255, 255, 255, 0.9);
+  --color-surface-glass: rgba(255, 255, 255, 0.7);
+  --color-surface-glass-border: rgba(255, 255, 255, 0.6);
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 30px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 20px rgba(102, 126, 234, 0.25);
+
+  --glass-blur: blur(12px);
+  --glass-border: 1px solid var(--color-surface-glass-border);
+
+  /* Layout */
+  --max-width: 1280px;
+  --header-height: 80px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 0% 0%, var(--color-bg-mesh-1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, var(--color-bg-mesh-2) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, var(--color-bg-mesh-1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, var(--color-bg-mesh-2) 0px, transparent 50%);
+  background-attachment: fixed;
+  color: var(--color-text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
